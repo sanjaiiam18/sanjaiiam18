@@ -17,17 +17,23 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js;AI+%26+Generative+AI+Builder;Java+%7C+DSA+%7C+Problem+Solving;Building+the+404+Developer+Ecosystem;Code.+Build.+Break.+Fix.+Repeat." alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js;AI+%26+Generative+AI+Builder;Java+%7C+DSA+%7C+Problem+Solving;Building+the+404+Developer+Ecosystem;Code.+Build.+Break.+Fix.+Repeat." alt="Typing SVG"/>
+
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/sanjaiiam18">
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-sanjaiiam18-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+
+<a href="https://www.linkedin.com/in/sanjai-m-441662332/">
+<img src="https://img.shields.io/badge/LinkedIn-Sanjai%20M-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sanjaiiam18&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -35,7 +41,7 @@
 
 # 👨‍💻 About Me
 
-<img align="right" alt="Coding" width="360" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+<img align="right" alt="Coding Animation" width="360" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
 ```javascript
 const sanjai = {
@@ -43,19 +49,19 @@ const sanjai = {
   education: "Computer Science Engineering",
   location: "India 🇮🇳",
 
+  interests: [
+    "Full Stack Development",
+    "Generative AI",
+    "Developer Tools",
+    "Problem Solving",
+    "System Design"
+  ],
+
   currentlyBuilding: [
     "AI-powered applications",
     "Developer tools",
     "Full-stack web applications",
     "404 Developer Ecosystem"
-  ],
-
-  learning: [
-    "Data Structures & Algorithms",
-    "System Design",
-    "Generative AI",
-    "Backend Architecture",
-    "Scalable Applications"
   ],
 
   primaryStack: [
@@ -65,6 +71,14 @@ const sanjai = {
     "React",
     "Next.js",
     "Node.js"
+  ],
+
+  learning: [
+    "Data Structures & Algorithms",
+    "System Design",
+    "Generative AI",
+    "Backend Architecture",
+    "Scalable Applications"
   ],
 
   philosophy:
@@ -78,54 +92,54 @@ const sanjai = {
 
 # 🚀 What I'm Building
 
-### 🧩 404 Developer Ecosystem
+## 🧩 404 Developer Ecosystem
 
 A collection of developer-focused tools and products designed to make building software simpler.
 
-* 🛠️ **404 CLI** — Component/project developer CLI
-* 🤖 **404 Chat API** — AI-powered developer utilities
-* 👥 **404 Community** — Developer-focused community platform
-* 🧠 AI-powered coding and productivity experiments
-* ⚡ Modern full-stack applications using Next.js
+```text
+                    404 ECOSYSTEM
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+          ▼              ▼              ▼
+      404 CLI       404 Chat API    404 Community
+          │              │              │
+          ▼              ▼              ▼
+     Developer         AI Tools      Developer
+       Tools                         Community
+```
 
-> **The goal:** Build useful tools, not just tutorial projects.
+### Current Projects
+
+* 🛠️ **404 CLI** — Developer CLI for creating and adding reusable components
+* 🤖 **404 Chat API** — AI-powered API experimentation
+* 👥 **404 Community** — Developer-focused community platform
+* 🧠 **CodEva** — AI-based code analysis and evaluation
+* 🎙️ **Zara** — AI voice assistant and experimentation platform
+* ⚡ Various AI, web, and developer-tool experiments
+
+> **Build useful things. Learn from them. Make them better.**
 
 ---
 
 # 🧠 Current Focus
 
-```text
-                    ┌─────────────────────┐
-                    │     SOFTWARE DEV    │
-                    └──────────┬──────────┘
-                               │
-             ┌─────────────────┼─────────────────┐
-             │                 │                 │
-             ▼                 ▼                 ▼
-        ┌──────────┐      ┌──────────┐      ┌──────────┐
-        │   DSA    │      │   AI/ML  │      │  FULL    │
-        │  Java    │      │ Gen AI   │      │  STACK   │
-        └──────────┘      └──────────┘      └──────────┘
-             │                 │                 │
-             ▼                 ▼                 ▼
-        Problem            AI Apps           Next.js
-        Solving            Agents            React
-        Algorithms         APIs              Node.js
-```
+<div align="center">
 
-### Currently learning
+|           Area          | Focus                               |
+| :---------------------: | :---------------------------------- |
+|        🧩 **DSA**       | Java, algorithms & problem solving  |
+|    🌐 **Full Stack**    | Next.js, React, Node.js             |
+|        🤖 **AI**        | LLMs, AI SDKs, AI applications      |
+|   🏗️ **Architecture**  | APIs, WebSockets & system design    |
+| 🛠️ **Developer Tools** | CLIs, libraries & automation        |
+|     🚀 **Projects**     | Building and shipping real products |
 
-* **Java + Data Structures & Algorithms**
-* **System Design & scalable architecture**
-* **Generative AI & LLM applications**
-* **REST APIs & backend architecture**
-* **Next.js / React ecosystem**
-* **WebSockets & real-time applications**
-* **Developer tooling & CLI development**
+</div>
 
 ---
 
-# 🛠️ Tech Stack
+# 💻 Tech Stack
 
 ### Languages
 
@@ -145,14 +159,14 @@ A collection of developer-focused tools and products designed to make building s
 <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,sqlite&theme=dark"/>
 </p>
 
-### AI & Developer Tools
+### AI & Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=dark"/>
 </p>
 
 <details>
-<summary><b>📦 Full Stack Breakdown</b></summary>
+<summary><b>📦 Full Tech Stack Breakdown</b></summary>
 
 <br/>
 
@@ -173,49 +187,94 @@ A collection of developer-focused tools and products designed to make building s
 
 # 🧩 Problem Solving
 
-I’m currently focused on becoming a **strong problem solver**, not someone who memorizes solutions.
+I'm focused on becoming a **strong problem solver**, not someone who memorizes solutions.
 
-### DSA Roadmap
+### DSA Journey
 
 ```text
 Arrays
-  ↓
+   ↓
 Strings
-  ↓
+   ↓
 Hashing
-  ↓
+   ↓
 Two Pointers
-  ↓
+   ↓
 Sliding Window
-  ↓
-Stack / Queue
-  ↓
+   ↓
+Stack & Queue
+   ↓
 Linked List
-  ↓
+   ↓
 Binary Search
-  ↓
+   ↓
 Trees
-  ↓
-Heap
-  ↓
+   ↓
+Binary Search Tree
+   ↓
+Heap & Priority Queue
+   ↓
 Graphs
-  ↓
+   ↓
+Trie
+   ↓
 Recursion & Backtracking
-  ↓
+   ↓
 Dynamic Programming
 ```
 
-### My approach
+### Problem-Solving Patterns
 
-> Understand the pattern → Solve from scratch → Analyze complexity → Optimize → Repeat.
+```text
+Two Pointers
+Sliding Window
+Prefix Sum
+Frequency Counting
+Hashing
+Fast & Slow Pointers
+Binary Search
+Recursion
+Backtracking
+Divide & Conquer
+DFS
+BFS
+Monotonic Stack
+Monotonic Queue
+Top K Elements
+Merge Intervals
+Greedy
+Dynamic Programming
+```
+
+### My Approach
+
+```text
+Understand the Problem
+        ↓
+Find the Pattern
+        ↓
+Build the Brute Force
+        ↓
+Optimize
+        ↓
+Analyze Time & Space
+        ↓
+Implement
+        ↓
+Test Edge Cases
+        ↓
+Repeat
+```
+
+> **Understand the pattern → Solve from scratch → Analyze complexity → Optimize → Repeat.**
 
 ---
 
 # 🤖 AI & Generative AI
 
-I'm particularly interested in the intersection of **AI + software engineering**.
+I'm interested in the intersection of **AI + Software Engineering**.
 
-Currently exploring:
+### Exploring
 
 * LLM-powered applications
 * AI chat interfaces
@@ -224,23 +283,59 @@ Currently exploring:
 * AI coding assistants
 * Voice assistants
 * AI agents
-* RAG-based applications
+* RAG applications
 * AI APIs and SDKs
 * AI-powered developer tools
 
+### AI Architecture
+
 ```text
-User
-  ↓
-Frontend
-  ↓
-API / AI Layer
-  ↓
-LLM
-  ↓
-Tools / Database / APIs
-  ↓
-Useful Result
+                    USER
+                      │
+                      ▼
+                ┌───────────┐
+                │  FRONTEND │
+                └─────┬─────┘
+                      │
+                      ▼
+                ┌───────────┐
+                │ API LAYER │
+                └─────┬─────┘
+                      │
+          ┌───────────┼───────────┐
+          │           │           │
+          ▼           ▼           ▼
+       LLM API     DATABASE      TOOLS
+          │           │           │
+          └───────────┼───────────┘
+                      │
+                      ▼
+                ┌───────────┐
+                │  RESULT   │
+                └───────────┘
 ```
+
+---
+
+# 🏗️ Developer Philosophy
+
+<div align="center">
+
+```text
+┌──────────────────────────────────────────────┐
+│                                              │
+│        LEARN → BUILD → BREAK → DEBUG        │
+│                         ↓                    │
+│                      IMPROVE                 │
+│                         ↓                    │
+│                       SHIP                   │
+│                                              │
+└──────────────────────────────────────────────┘
+```
+
+### If I can build it, I understand it better.
+
+</div>
 
 ---
 
@@ -253,7 +348,9 @@ Useful Result
 <br/><br/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sanjaiiam18&theme=radical" height="175"/>
-&nbsp;
+
+  
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sanjaiiam18&theme=radical" height="175"/>
 
 <br/><br/>
@@ -264,39 +361,54 @@ Useful Result
 
 ---
 
-# 🏗️ Featured Projects
+# 📈 GitHub Activity
 
 <div align="center">
 
-|         Project        | What it does                                              |
-| :--------------------: | :-------------------------------------------------------- |
-|     🧩 **404 CLI**     | Developer CLI for creating and adding reusable components |
-|   🤖 **404 Chat API**  | AI-powered chat/API experimentation                       |
-|  👥 **404 Community**  | Developer community platform                              |
-|      🎙️ **Zara**      | AI voice assistant with multilingual capabilities         |
-|      🧠 **CodEva**     | AI-based code analysis and evaluation                     |
-| 💻 **Developer Tools** | Various tools built around AI, APIs and web development   |
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjaiiam18&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="95%"/>
 
 </div>
 
 ---
 
-# 🎯 Developer Philosophy
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=sanjaiiam18&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+
+</div>
+
+---
+
+# 🎯 What I'm Working Towards
 
 ```text
-┌─────────────────────────────────────────────┐
-│                                             │
-│   Learn → Build → Break → Debug → Improve  │
-│                                             │
-│   Don't chase every technology.            │
-│   Build things that solve real problems.   │
-│                                             │
-└─────────────────────────────────────────────┘
+                    SOFTWARE ENGINEER
+                           │
+          ┌────────────────┼────────────────┐
+          │                │                │
+          ▼                ▼                ▼
+       DSA / CP          SYSTEM DESIGN       AI
+          │                │                │
+          ▼                ▼                ▼
+     Problem Solving     Architecture     AI Systems
+          │                │                │
+          └────────────────┼────────────────┘
+                           │
+                           ▼
+                   REAL WORLD PRODUCTS
 ```
 
-### My rule:
+### Goals
 
-**If I can build it, I understand it better.**
+* Build production-ready applications
+* Become strong at DSA and problem solving
+* Understand backend architecture deeply
+* Build useful AI-powered products
+* Create developer tools people actually use
+* Contribute to open source
+* Keep experimenting with new technologies
 
 ---
 
@@ -305,15 +417,11 @@ Useful Result
 <div align="center">
 
 <a href="https://github.com/sanjaiiam18">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-sanjaiiam18-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:your-email@example.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://www.linkedin.com/in/sanjai-m-441662332/">
+<img src="https://img.shields.io/badge/LinkedIn-Sanjai%20M-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
@@ -322,10 +430,12 @@ Useful Result
 
 <div align="center">
 
-### ⚡ Build something interesting.
+### ⚡ Build. Break. Learn. Ship.
 
-**Code. Create. Experiment. Ship.**
+**Turning ideas into software, one commit at a time.**
 
-</div>
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=100&section=footer" width="100%"/>
+
+</div>
