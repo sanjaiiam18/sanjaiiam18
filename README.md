@@ -4,10 +4,9 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · sanjaiiam18</sub></p>
-<h1>cyvex</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>I'm a developer skilled in React, Node js and JavaScript. I love diving into different programming languages and expanding my knowledge.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<h1><strong>cyvex</strong></h1>
+<h2>Software Developer | GenAI Engineer | Builder of Thingsr</h2>
+<p>I build software, experiment with emerging technologies, and turn ideas into working products.</p>
 
 <p><a href="https://github.com/sanjaiiam18">GitHub</a></p>
 </td>
@@ -16,4 +15,8 @@
 </td>
 </tr>
 </table>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=sanjaiiam18&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=sanjaiiam18&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 </div>
